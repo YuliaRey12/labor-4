@@ -1,0 +1,12 @@
+# Datasets
+data/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Models
+*.pth
+*.onnx
+*.tar

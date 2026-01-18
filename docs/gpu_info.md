@@ -1,8 +1,5 @@
 # GPU information
 
-Device: cpu
-
-GPU name: None  
-VRAM (GB): 0  
-
-cuda available: False
+cuda available: True
+device: NVIDIA GeForce GTX 1660 SUPER
+total_memory_GB: 6.0
